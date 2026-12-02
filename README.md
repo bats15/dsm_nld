@@ -62,8 +62,8 @@ The notebook walks through the full pipeline:
 ## Getting started
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/bats15/dsm_nld.git
+cd dsm_nld
 pip install numpy scipy matplotlib torch jupyter
 jupyter notebook non_linear.ipynb
 ```
