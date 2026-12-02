@@ -11,7 +11,7 @@ A from-scratch 1D implementation of **local denoising score matching (local-DSM)
 ## Motivation
 
 Denoising score matching (DSM) is the standard way to train diffusion models, but it needs the score of the
-transition kernel `∇ log q(y_t | y_0)`. For **linear** SDEs this kernel is Gaussian, so the score is available in
+transition kernel `$∇ log q(y_t | y_0)$`. For **linear** SDEs this kernel is Gaussian, so the score is available in
 closed form. For **nonlinear** SDEs it is not Gaussian, and getting it means solving the Fokker–Planck equation,
 which is infeasible in high dimensions. The alternative, implicit score matching (ISM), needs the divergence of the
 score network and relies on the noisy Hutchinson trace estimator.
