@@ -119,11 +119,10 @@ $$
 
 ```
 .
-├── non_linear.ipynb          # Full implementation and experiments
-├── docs/
-│   ├── Final_mfdm.pdf        # Project presentation slides
-│   └── singhal24a.pdf        # Reference paper
-└── README.md
+├── LICENSE
+├── README.md
+├── Slides.pdf                # Project presentation slides
+└── non_linear.ipynb           # Full implementation and experiments
 ```
 
 ## Getting started
@@ -167,6 +166,29 @@ $p_{\text{data}}$ (modes near $-2$ and $+2$). See the notebook and slides for th
 }
 ```
 
-## Acknowledgements
+## License and Attribution
 
-All credit for the method goes to the original authors. This repository is a course project re-implementation in 1D.
+**Implementation.** The code, notebook, and accompanying notes in this
+repository are original work by Mohammed Basit Warsi and Tanmay Sharma, and
+are released under the [MIT License](LICENSE).
+
+**Method.** The local denoising score matching (local-DSM) method implemented
+here was developed by Raghav Singhal, Mark Goldstein, and Rajesh Ranganath in
+[*What's the Score? Automated Denoising Score Matching for Nonlinear
+Diffusions*](https://proceedings.mlr.press/v235/singhal24a.html) (ICML 2024).
+All credit for the method, algorithms, and underlying ideas belongs to them.
+This repository is an independent, from-scratch 1D re-implementation for a
+course project and is not affiliated with or endorsed by the original authors.
+
+The [MIT License](LICENSE) applies only to the code and materials we authored.
+It does not apply to the original paper, which remains the property of its
+authors and publisher. If you use this work, please cite the original paper:
+
+    @inproceedings{singhal2024score,
+      title     = {What's the Score? Automated Denoising Score Matching for Nonlinear Diffusions},
+      author    = {Singhal, Raghav and Goldstein, Mark and Ranganath, Rajesh},
+      booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+      series    = {PMLR},
+      volume    = {235},
+      year      = {2024}
+    }
